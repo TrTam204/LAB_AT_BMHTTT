@@ -6,7 +6,6 @@
 - **Họ và tên:** Nguyễn Hồ Trương Tam
 - **MSSV:** 1150080156
 - **Lớp:** 11CNPM2
-- **GitHub:** [TrTam204](https://www.google.com/search?q=https://github.com/TrTam204)
 
 ## 2. Mục tiêu và Nội dung bài thực hành
 Xây dựng ứng dụng desktop bằng **Java Swing (Maven)** cài đặt 6 thuật toán mã hóa đối xứng cổ điển, tích hợp lưu trữ lịch sử thao tác vào hệ quản trị cơ sở dữ liệu **Microsoft SQL Server** qua JDBC (`mssql-jdbc`) và thực hiện 3 kỹ thuật phân tích (tấn công) mật mã cổ điển:
@@ -30,7 +29,7 @@ Xây dựng ứng dụng desktop bằng **Java Swing (Maven)** cài đặt 6 thu
 ## 4. Hướng dẫn cài đặt và chạy chương trình
 ### Bước 1: Thiết lập Cơ sở dữ liệu SQL Server
 1. Mở **SQL Server Configuration Manager**, bật giao thức **TCP/IP** cho instance `SQLEXPRESS`, đặt **TCP Port = `14333`** trong mục `IPAll` (xóa trống `TCP Dynamic Ports`) và khởi động lại dịch vụ SQL Server.
-2. Mở **SSMS**, kết nối bằng quyền quản trị và chạy tệp `SQL/LAB10_Tao_CSDL_va_TruyVan.sql` (phần tạo CSDL) để khởi tạo database `LAB1_MaHoaCoDien` và bảng `dbo.history`.
+2. Mở **SSMS**, kết nối bằng quyền quản trị và chạy tệp `LAB1_MaHoaCoDien/sql.sql` (phần tạo CSDL) để khởi tạo database `LAB1_MaHoaCoDien` và bảng `dbo.history`.
 3. Tạo login SQL Server Authentication cho môi trường thực hành cá nhân và cấp quyền `SELECT, INSERT, DELETE` trên bảng `dbo.history`.
 
 ### Bước 2: Biên dịch và chạy dự án trên Apache NetBeans
