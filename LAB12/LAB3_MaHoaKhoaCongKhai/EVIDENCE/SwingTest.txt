@@ -1,0 +1,11 @@
+PASS | Swing RSA OAEP randomized
+PASS | Swing RSA decrypt
+PASS | Swing ECC decrypt
+PASS | Swing ECC wrong key
+PASS | Swing ECC restored key via KeyStorage
+PASS | Swing RSA-AES long text (1640 chars)
+PASS | Swing RSA-AES tampering
+PASS | Swing ECDSA VALID
+PASS | Swing ECDSA changed message
+PASS | Swing ECDSA wrong key
+TOTAL: 10 PASS; Swing crypto handlers executed; no SQL Server connection.

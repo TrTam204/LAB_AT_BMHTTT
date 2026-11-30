@@ -1,0 +1,10 @@
+LabDatabase|LabLoginExists
+-----------|--------------
+LAB3_MaHoaKhoaCongKhai|1
+permission_name|state_desc
+---------------|----------
+INSERT|GRANT
+SELECT|GRANT
+HistoryRows
+-----------
+0

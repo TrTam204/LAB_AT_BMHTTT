@@ -1,0 +1,23 @@
+PASS | RSA 2048 round trip
+PASS | RSA 2048 ciphertext bytes
+PASS | RSA 2048 randomized
+PASS | RSA 2048 boundary 190
+PASS | RSA 2048 rejects 191
+PASS | RSA 3072 round trip
+PASS | RSA 3072 ciphertext bytes
+PASS | RSA 3072 randomized
+PASS | RSA 3072 boundary 318
+PASS | RSA 3072 rejects 319
+PASS | ECC round trip
+PASS | ECC wrong private key
+PASS | ECC altered ciphertext
+PASS | ECC Save/Load restores old ciphertext
+PASS | Key file wrong password
+PASS | Key file tampering
+PASS | RSA-AES >1000 chars (1800)
+PASS | RSA-AES tampered tag
+PASS | ECDSA VALID
+PASS | ECDSA modified message INVALID
+PASS | ECDSA wrong public key INVALID
+PASS | No DB: truthful history status
+TOTAL: 22 PASS; SQL Server integration not tested.

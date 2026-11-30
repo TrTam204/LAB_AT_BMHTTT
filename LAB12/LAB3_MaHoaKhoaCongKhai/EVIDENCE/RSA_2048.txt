@@ -1,0 +1,10 @@
+RSA 2048 bit | OAEP SHA-256 / MGF1 SHA-256
+KeyGen 223.184 ms | Encrypt 29.149 ms | Decrypt 4.806 ms
+Ciphertext: 256 byte | Base64: 344 chars | Max plaintext: 190 byte
+Plaintext: HELLO RSA
+Ciphertext (Base64): jeimG5c96KIbKyuY2HkjP512QQgJ1QS0Sp2lfyOvoOfVYgqHQSDsr/+/iHlAaRZRp/cXad9fVoJ0IFdY8aw42X13lFrTkMg/Ngud3UVN33JnD7zERBpUZ0HQhIchJJPSYxIkEAtvyBGP/vAqMQBeMPEoHs1YIMrNZCa1E3dNf6NVQXjrh9kQRwh/r1Xj8s8ISZasaK7vk02qsTSRFW1LRwlz+AUl2GRFrh5nm/ZCeO9mxkGoq0vk6JvNnMw/bGRW0wzQullyb6u3aRjjwt3v8KKdNrMral10r2nsRrebl+Mdv9R/ZK0sxNcKhv6YA83o1ypSsJLpCHu48R311VcSEg==
+Decrypted: HELLO RSA
+Randomized OAEP: true
+190 byte: PASS
+191 byte: REJECTED
+

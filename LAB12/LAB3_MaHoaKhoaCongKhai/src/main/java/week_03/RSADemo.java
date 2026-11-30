@@ -1,0 +1,7 @@
+package week_03;
+import java.security.*;
+import java.util.*;
+import javax.crypto.Cipher;
+public class RSADemo {
+    public static void main(String[] args) throws Exception {for(int bits:new int[]{2048,3072}){if(args.length>0&&bits!=Integer.parseInt(args[0]))continue;byte[] msg=CryptoSupport.utf8("HELLO RSA");long t=System.nanoTime();KeyPair k=CryptoSupport.rsaKeys(bits);double gen=(System.nanoTime()-t)/1e6;t=System.nanoTime();byte[] c=CryptoSupport.rsa(Cipher.ENCRYPT_MODE,k.getPublic(),msg);double enc=(System.nanoTime()-t)/1e6;t=System.nanoTime();byte[] p=CryptoSupport.rsa(Cipher.DECRYPT_MODE,k.getPrivate(),c);double dec=(System.nanoTime()-t)/1e6;int n=CryptoSupport.limit(k.getPublic());System.out.printf(Locale.ROOT,"RSA %d bit | OAEP SHA-256 / MGF1 SHA-256%nKeyGen %.3f ms | Encrypt %.3f ms | Decrypt %.3f ms%nCiphertext: %d byte | Base64: %d chars | Max plaintext: %d byte%n",bits,gen,enc,dec,c.length,CryptoSupport.b64(c).length(),n);System.out.println("Plaintext: HELLO RSA\nCiphertext (Base64): "+CryptoSupport.b64(c)+"\nDecrypted: "+CryptoSupport.text(p));System.out.println("Randomized OAEP: "+!Arrays.equals(c,CryptoSupport.rsa(Cipher.ENCRYPT_MODE,k.getPublic(),msg)));CryptoSupport.rsa(Cipher.ENCRYPT_MODE,k.getPublic(),new byte[n]);System.out.println(n+" byte: PASS");try{CryptoSupport.rsa(Cipher.ENCRYPT_MODE,k.getPublic(),new byte[n+1]);throw new AssertionError("Limit not enforced");}catch(IllegalArgumentException ex){System.out.println((n+1)+" byte: REJECTED\n");}}}
+}

@@ -1,0 +1,46 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< vn.edu.lab:LAB3_MaHoaKhoaCongKhai >------------------
+[INFO] Building LAB3_MaHoaKhoaCongKhai 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ LAB3_MaHoaKhoaCongKhai ---
+[INFO] Deleting target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ LAB3_MaHoaKhoaCongKhai ---
+[INFO] skip non existing resourceDirectory src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ LAB3_MaHoaKhoaCongKhai ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 14 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ LAB3_MaHoaKhoaCongKhai ---
+[INFO] skip non existing resourceDirectory src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ LAB3_MaHoaKhoaCongKhai ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ LAB3_MaHoaKhoaCongKhai ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junit.JUnit3Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running week_03.SelfTest
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in week_03.SelfTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ LAB3_MaHoaKhoaCongKhai ---
+[INFO] Building jar: target\LAB3_MaHoaKhoaCongKhai-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.345 s
+[INFO] Finished at: 2026-11-30T22:16:22+07:00
+[INFO] ------------------------------------------------------------------------
