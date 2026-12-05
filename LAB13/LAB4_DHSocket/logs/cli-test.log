@@ -1,0 +1,7 @@
+PASS CLI Connection refused
+PASS CLI Client gửi AES-GCM
+PASS CLI hai fingerprint trùng nhau
+PASS CLI Server giải mã tiếng Việt
+PASS CLI kết nối lại
+PASS CLI/Crypto từ chối 16002 byte và chấp nhận đúng 16000 byte UTF-8
+PASS CLI khóa mới sau kết nối lại

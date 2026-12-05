@@ -1,0 +1,41 @@
+PASS DH 2048 và cùng p, g
+PASS Bí mật chung độc lập trùng nhau
+PASS Fingerprint DH trùng nhau
+PASS Khóa DES dẫn xuất trùng nhau
+PASS DES tiếng Việt
+PASS DES từ chối HEX lỗi
+PASS DES từ chối Base64 lỗi
+PASS DES từ chối khung ngắn
+PASS AES-GCM tiếng Việt
+PASS AES-GCM từ chối tag bị thay đổi
+PASS AES-GCM từ chối khóa sai
+PASS Test Connection SQL Server
+PASS Mật khẩu qua form và JDBC Test Connection
+PASS Swing A.pub/B.pub xuất và đọc chéo
+PASS Swing bí mật chung trùng nhau
+PASS Swing fingerprint trùng nhau
+PASS Swing A.txt/B.txt chứa cùng khóa DES
+PASS Swing DESCS mã hóa bằng khóa Alice
+PASS Hộp thoại Save to File
+PASS Tệp bản mã DES
+PASS Swing Save to File UTF-8
+PASS Hộp thoại Open File
+PASS Swing Open File đúng bản mã
+PASS Swing DESCS khóa Bob giải mã tiếng Việt
+PASS Swing DESCS báo lỗi bản mã hỏng
+PASS Swing Client báo Connection refused
+PASS Swing Start cổng 12345
+PASS Swing Client bắt tay lần 1
+PASS Swing TCP nhận tiếng Việt
+PASS Hai đầu TCP có cùng fingerprint
+PASS Swing Disconnect
+PASS Swing Reconnect
+PASS Phiên TCP mới dùng fingerprint AES khác
+PASS Swing TCP sau reconnect
+PASS Ứng dụng ghi sự kiện SEND vào SQL
+PASS Swing Stop khi có Client hoạt động
+PASS Bind lại cổng sau Stop khi đang nhận
+PASS Swing Stop trong lúc chờ accept
+PASS Stop đóng client trong lúc bắt tay DH
+PASS Swing tải JTable từ SQL Server
+PASS JTable hiển thị sự kiện RECEIVE từ phiên vừa chạy

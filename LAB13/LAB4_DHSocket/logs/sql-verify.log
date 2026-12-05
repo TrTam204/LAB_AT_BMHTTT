@@ -1,0 +1,50 @@
+Changed database context to 'LAB4_DHSocket'.
+id|event_time|actor|action_name|result_status
+--|----------|-----|-----------|-------------
+58|2026-12-05 09:25:59|Server|STOP|SUCCESS
+57|2026-12-05 09:25:59|Server|START|SUCCESS
+56|2026-12-05 09:25:59|Server|STOP|SUCCESS
+55|2026-12-05 09:25:59|Server|START|SUCCESS
+54|2026-12-05 09:25:59|Client|DISCONNECT|SUCCESS
+53|2026-12-05 09:25:59|Server|STOP|SUCCESS
+52|2026-12-05 09:25:58|Server|RECEIVE|SUCCESS
+51|2026-12-05 09:25:58|Client|SEND|SUCCESS
+50|2026-12-05 09:25:58|Client|CONNECT|SUCCESS
+49|2026-12-05 09:25:58|Server|ACCEPT|SUCCESS
+48|2026-12-05 09:25:58|Client|DISCONNECT|SUCCESS
+47|2026-12-05 09:25:58|Server|CLIENT_DISCONNECT|SUCCESS
+46|2026-12-05 09:25:56|Server|RECEIVE|SUCCESS
+45|2026-12-05 09:25:56|Server|START|SUCCESS
+44|2026-12-05 09:25:56|Client|CONNECT|SUCCESS
+43|2026-12-05 09:25:56|Server|ACCEPT|SUCCESS
+42|2026-12-05 09:25:56|Client|SEND|SUCCESS
+41|2026-12-05 09:25:55|Client|CONNECT|FAIL
+40|2026-12-05 09:25:54|DESCS|DECRYPT|FAIL
+39|2026-12-05 09:25:53|DESCS|DECRYPT|SUCCESS
+
+(20 rows affected)
+TotalEvents
+-----------
+58
+
+(1 rows affected)
+UnexpectedMetadataRows
+----------------------
+0
+
+(1 rows affected)
+column_id|name|type_name|max_length|scale|is_nullable|is_identity|default_value
+---------|----|---------|----------|-----|-----------|-----------|-------------
+1|id|bigint|8|0|0|1|NULL
+2|event_time|datetime2|6|0|0|0|(sysdatetime())
+3|actor|nvarchar|160|0|0|0|NULL
+4|action_name|nvarchar|200|0|0|0|NULL
+5|result_status|nvarchar|100|0|0|0|NULL
+
+(5 rows affected)
+state_desc|permission_name
+----------|---------------
+GRANT|INSERT
+GRANT|SELECT
+
+(2 rows affected)
