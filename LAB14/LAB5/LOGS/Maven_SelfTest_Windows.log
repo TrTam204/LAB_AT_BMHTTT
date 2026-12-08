@@ -1,0 +1,67 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< vn.edu.lab:LAB5_HamBam >-----------------------
+[INFO] Building LAB5_HamBam 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ LAB5_HamBam ---
+[INFO] skip non existing resourceDirectory D:\A.monhoc\LAB_AT_BMHTTT\LAB14\LAB5_HamBam\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ LAB5_HamBam ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ LAB5_HamBam ---
+[INFO] skip non existing resourceDirectory D:\A.monhoc\LAB_AT_BMHTTT\LAB14\LAB5_HamBam\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ LAB5_HamBam ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.193 s
+[INFO] Finished at: 2026-12-08T13:20:53+07:00
+[INFO] ------------------------------------------------------------------------
+PASS	MD5 abc
+PASS	SHA-1 abc
+PASS	SHA-256 abc
+PASS	SHA-512 abc
+PASS	MD5 abd
+PASS	SHA-1 abd
+PASS	SHA-256 abd
+PASS	SHA-512 abd
+PASS	MD5 Tiếng Việt có dấu
+PASS	SHA-1 Tiếng Việt có dấu
+PASS	SHA-256 Tiếng Việt có dấu
+PASS	SHA-512 Tiếng Việt có dấu
+PASS	MD5 {empty}
+PASS	SHA-1 {empty}
+PASS	SHA-256 {empty}
+PASS	SHA-512 {empty}
+PASS	MD5 {long}
+PASS	SHA-1 {long}
+PASS	SHA-256 {long}
+PASS	SHA-512 {long}
+PASS	MD5 abc khác abd
+PASS	Thiếu sidecar
+PASS	MATCH ban đầu
+PASS	MISMATCH sau sửa
+PASS	MATCH khôi phục
+PASS	Sai định dạng sidecar
+PASS	Chủ thể và tổ chức phát hành
+PASS	RSA 2048
+PASS	SHA256withRSA và chữ ký
+PASS	Thời hạn 365 ngày
+PASS	Đọc PEM và fingerprint
+PASS	CN trống
+PASS	Country sai
+BCrypt A $2a$12$ZNmHQaCEjDHPaT/gH42uk.jYLa1rhiTzH14OCqKPaPFF5UnB9wAF.
+BCrypt B $2a$12$dqybnEZJjxOH7NqnfNebfeTfz60JmZi7jpVgqc9YR5E5EcUgIz52e
+Hai lần băm (ms) 566
+PASS	Salt ngẫu nhiên
+PASS	Cost và độ dài
+PASS	Xác thực cả hai hash
+PASS	Sai mật khẩu
+PASS	Mật khẩu ngắn
+PASS	Giới hạn 72 byte
+PASS	BCrypt sai định dạng

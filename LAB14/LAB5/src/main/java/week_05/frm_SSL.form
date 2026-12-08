@@ -1,0 +1,248 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="2" />
+    <Property name="title" type="java.lang.String" value="X.509 Certificate" />
+  </Properties>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace max="32767" attributes="0" />
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Component id="lbl_student" min="-2" pref="-1" max="32767" attributes="0" />
+            <Group type="102" attributes="0">
+              <Component id="lbl_1" min="-2" pref="-1" max="-2" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="txt_cn" min="-2" pref="150" max="32767" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="lbl_3" min="-2" pref="-1" max="-2" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="txt_o" min="-2" pref="150" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="lbl_5" min="-2" pref="-1" max="-2" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="txt_ou" min="-2" pref="150" max="32767" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="lbl_7" min="-2" pref="-1" max="-2" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="txt_l" min="-2" pref="150" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="lbl_9" min="-2" pref="-1" max="-2" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="txt_st" min="-2" pref="150" max="32767" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="lbl_11" min="-2" pref="-1" max="-2" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="txt_c" min="-2" pref="150" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="btn_generate" min="-2" pref="-1" max="-2" attributes="0" />
+              <EmptySpace min="8" pref="8" max="8" attributes="0" />
+              <Component id="btn_save" min="-2" pref="-1" max="-2" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="lbl_15" min="-2" pref="-1" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="scroll_info" min="-2" pref="620" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="lbl_17" min="-2" pref="-1" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="scroll_certificate" min="-2" pref="620" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="lbl_status" min="-2" pref="620" max="32767" attributes="0" />
+            </Group>
+          </Group>
+          <EmptySpace max="32767" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace max="32767" attributes="0" />
+          <Component id="lbl_student" min="-2" pref="-1" max="-2" attributes="0" />
+          <EmptySpace min="8" pref="8" max="8" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="lbl_1" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="txt_cn" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="lbl_3" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="txt_o" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="lbl_5" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="txt_ou" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="lbl_7" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="txt_l" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="lbl_9" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="txt_st" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="lbl_11" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="txt_c" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="btn_generate" min="-2" pref="-1" max="-2" attributes="0" />
+            <Component id="btn_save" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="lbl_15" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="scroll_info" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="lbl_17" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="scroll_certificate" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="lbl_status" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <EmptySpace max="32767" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lbl_student">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Nguyễn Hồ Trường Tam  •  MSSV 1150080156" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Dialog" size="16" style="1" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_1">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Common Name (CN)" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_cn">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="lab5.local" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_3">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Organization (O)" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_o">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Truong Dai hoc" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_5">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Unit (OU)" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_ou">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Khoa CNTT" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_7">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Locality (L)" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_l">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Ho Chi Minh" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_9">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="State (ST)" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_st">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Ho Chi Minh" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_11">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Country (C)" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txt_c">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="VN" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_generate">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Generate Certificate" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_generateActionPerformed" />
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btn_save">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Save Certificate" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_saveActionPerformed" />
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_15">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Thông tin chứng chỉ" />
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scroll_info">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="txt_info">
+          <Properties>
+            <Property name="rows" type="int" value="9" />
+            <Property name="lineWrap" type="boolean" value="true" />
+            <Property name="editable" type="boolean" value="false" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lbl_17">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Chứng chỉ PEM" />
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scroll_certificate">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="txt_certificate">
+          <Properties>
+            <Property name="rows" type="int" value="5" />
+            <Property name="lineWrap" type="boolean" value="true" />
+            <Property name="editable" type="boolean" value="false" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lbl_status">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Sẵn sàng." />
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>

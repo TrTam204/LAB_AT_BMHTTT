@@ -1,0 +1,13 @@
+PASS	JDBC LAB5
+PASS	Đăng ký username chứa dấu nháy
+PASS	Trùng username
+PASS	Login đúng
+PASS	Login sai
+PASS	Username chưa tồn tại
+HashHistory [INSERT, SELECT]
+PASS	Quyền HashHistory
+PasswordUsers [INSERT, SELECT]
+PASS	Quyền PasswordUsers
+CertificateHistory [INSERT, SELECT]
+PASS	Quyền CertificateHistory
+PASS	SQL lưu BCrypt

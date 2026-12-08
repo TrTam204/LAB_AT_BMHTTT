@@ -1,0 +1,102 @@
+﻿Mã,Nhóm,Kiểm thử,Trạng thái,Kết quả hoặc lý do,Log
+T001,SelfTest,MD5 abc,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T002,SelfTest,SHA-1 abc,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T003,SelfTest,SHA-256 abc,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T004,SelfTest,SHA-512 abc,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T005,SelfTest,MD5 abd,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T006,SelfTest,SHA-1 abd,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T007,SelfTest,SHA-256 abd,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T008,SelfTest,SHA-512 abd,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T009,SelfTest,MD5 Tiếng Việt có dấu,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T010,SelfTest,SHA-1 Tiếng Việt có dấu,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T011,SelfTest,SHA-256 Tiếng Việt có dấu,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T012,SelfTest,SHA-512 Tiếng Việt có dấu,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T013,SelfTest,MD5 {empty},PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T014,SelfTest,SHA-1 {empty},PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T015,SelfTest,SHA-256 {empty},PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T016,SelfTest,SHA-512 {empty},PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T017,SelfTest,MD5 {long},PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T018,SelfTest,SHA-1 {long},PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T019,SelfTest,SHA-256 {long},PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T020,SelfTest,SHA-512 {long},PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T021,SelfTest,MD5 abc khác abd,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T022,SelfTest,Thiếu sidecar,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T023,SelfTest,MATCH ban đầu,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T024,SelfTest,MISMATCH sau sửa,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T025,SelfTest,MATCH khôi phục,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T026,SelfTest,Sai định dạng sidecar,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T027,SelfTest,Chủ thể và tổ chức phát hành,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T028,SelfTest,RSA 2048,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T029,SelfTest,SHA256withRSA và chữ ký,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T030,SelfTest,Thời hạn 365 ngày,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T031,SelfTest,Đọc PEM và fingerprint,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T032,SelfTest,CN trống,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T033,SelfTest,Country sai,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T034,SelfTest,Salt ngẫu nhiên,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T035,SelfTest,Cost và độ dài,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T036,SelfTest,Xác thực cả hai hash,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T037,SelfTest,Sai mật khẩu,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T038,SelfTest,Mật khẩu ngắn,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T039,SelfTest,Giới hạn 72 byte,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T040,SelfTest,BCrypt sai định dạng,PASS,Điều kiện kiểm tra đúng,SelfTest_Windows.log
+T041,SQL JDBC,JDBC LAB5,PASS,Điều kiện kiểm tra đúng,Integration_Windows.log
+T042,SQL JDBC,Đăng ký username chứa dấu nháy,PASS,Điều kiện kiểm tra đúng,Integration_Windows.log
+T043,SQL JDBC,Trùng username,PASS,Điều kiện kiểm tra đúng,Integration_Windows.log
+T044,SQL JDBC,Login đúng,PASS,Điều kiện kiểm tra đúng,Integration_Windows.log
+T045,SQL JDBC,Login sai,PASS,Điều kiện kiểm tra đúng,Integration_Windows.log
+T046,SQL JDBC,Username chưa tồn tại,PASS,Điều kiện kiểm tra đúng,Integration_Windows.log
+T047,SQL JDBC,Quyền HashHistory,PASS,Điều kiện kiểm tra đúng,Integration_Windows.log
+T048,SQL JDBC,Quyền PasswordUsers,PASS,Điều kiện kiểm tra đúng,Integration_Windows.log
+T049,SQL JDBC,Quyền CertificateHistory,PASS,Điều kiện kiểm tra đúng,Integration_Windows.log
+T050,SQL JDBC,SQL lưu BCrypt,PASS,Điều kiện kiểm tra đúng,Integration_Windows.log
+T051,Swing,GUI 00_ChuanBi/01_Menu,PASS,"LAB 5 – Hàm băm, chứng chỉ số và BCrypt",Swing_Windows.log
+T052,Swing,GUI 06_SQL_Server/01_SQL_KetNoi_ThanhCong,PASS,Kết nối thành công: Microsoft SQL Server 16.00.1000 - database LAB5_HamBam,Swing_Windows.log
+T053,Swing,GUI 01_MD5/01_MD5_abc,PASS,128 bit · 32 HEX (Đã lưu lịch sử SQL Server),Swing_Windows.log
+T054,Swing,GUI 01_MD5/02_MD5_abd,PASS,128 bit · 32 HEX (Đã lưu lịch sử SQL Server),Swing_Windows.log
+T055,Swing,GUI 01_MD5/03_MD5_TiengViet,PASS,128 bit · 32 HEX (Đã lưu lịch sử SQL Server),Swing_Windows.log
+T056,Swing,GUI 01_MD5/04_MD5_Rong,PASS,128 bit · 32 HEX (Đã lưu lịch sử SQL Server),Swing_Windows.log
+T057,Swing,GUI 01_MD5/05_MD5_VanBanDai,PASS,128 bit · 32 HEX (Đã lưu lịch sử SQL Server),Swing_Windows.log
+T058,Swing,GUI 02_SHA/01_SHA_abc,PASS,(Đã lưu lịch sử SQL Server),Swing_Windows.log
+T059,Swing,GUI 02_SHA/02_SHA_abd,PASS,(Đã lưu lịch sử SQL Server),Swing_Windows.log
+T060,Swing,GUI 02_SHA/03_SHA_TiengViet,PASS,(Đã lưu lịch sử SQL Server),Swing_Windows.log
+T061,Swing,GUI 03_FileHash/09_Verify_Thieu_Sidecar,PASS,Lỗi: Chưa có tệp hopdong.txt.sha256. Hãy bấm Save Hash trước.,Swing_Windows.log
+T062,Swing,GUI 03_FileHash/02_FileHash_SHA256,PASS,(Đã lưu lịch sử SQL Server),Swing_Windows.log
+T063,Swing,GUI 03_FileHash/03_Save_Hash,PASS,Đã lưu hopdong.txt.sha256,Swing_Windows.log
+T064,Swing,GUI 03_FileHash/04_Verify_MATCH,PASS,MATCH · Tệp khớp với SHA-256 đã lưu.,Swing_Windows.log
+T065,Swing,GUI 03_FileHash/06_Verify_MISMATCH,PASS,MISMATCH · Nội dung tệp đã thay đổi.,Swing_Windows.log
+T066,Swing,GUI 03_FileHash/07_KhoiPhuc_MATCH,PASS,MATCH · Tệp khớp với SHA-256 đã lưu.,Swing_Windows.log
+T067,Swing,GUI 03_FileHash/10_Sidecar_Sai,PASS,Lỗi: Tệp .sha256 sai định dạng hoặc tên tệp.,Swing_Windows.log
+T068,Swing,GUI 04_X509/01_Generate_Certificate,PASS,Chữ ký và thời hạn hợp lệ. (Đã lưu thông tin chứng chỉ vào SQL Server),Swing_Windows.log
+T069,Swing,GUI 04_X509/02_Save_Certificate,PASS,Đã lưu lab5_certificate.pem.txt,Swing_Windows.log
+T070,Swing,GUI 04_X509/07_CN_KhongHopLe,PASS,Lỗi: CN (Common Name) không được để trống.,Swing_Windows.log
+T071,Swing,GUI 04_X509/08_Country,PASS,"Lỗi: C (Country) phải là mã 2 chữ cái, ví dụ VN.",Swing_Windows.log
+T072,Swing,GUI 05_BCrypt/01_BCrypt_Hash_Lan1,PASS,Cost 12 · 60 ký tự · 344 ms,Swing_Windows.log
+T073,Swing,GUI 05_BCrypt/02_BCrypt_Hash_Lan2,PASS,Cost 12 · 60 ký tự · 283 ms,Swing_Windows.log
+T074,Swing,GUI 05_BCrypt/03_Verify_Dung_MatKhau,PASS,Đúng mật khẩu.,Swing_Windows.log
+T075,Swing,GUI 05_BCrypt/04_Verify_Sai_MatKhau,PASS,Sai mật khẩu.,Swing_Windows.log
+T076,Swing,GUI 05_BCrypt/05_MatKhau_QuaNgan,PASS,Lỗi: Mật khẩu phải có ít nhất 8 ký tự.,Swing_Windows.log
+T077,Swing,GUI 05_BCrypt/06_Register_SQL_ThanhCong,PASS,Đăng ký thành công.,Swing_Windows.log
+T078,Swing,GUI 05_BCrypt/07_Register_Trung_Username,PASS,Lỗi: Username đã tồn tại.,Swing_Windows.log
+T079,Swing,GUI 05_BCrypt/08_Login_SQL_ThanhCong,PASS,Đăng nhập thành công.,Swing_Windows.log
+T080,Swing,GUI 05_BCrypt/09_Login_SQL_ThatBai,PASS,Sai tên đăng nhập hoặc mật khẩu.,Swing_Windows.log
+T081,Swing,GUI 05_BCrypt/11_Unknown,PASS,Sai tên đăng nhập hoặc mật khẩu.,Swing_Windows.log
+T082,Swing,GUI 05_BCrypt/12_BCrypt_Invalid,PASS,Lỗi: Chuỗi BCrypt không hợp lệ (phải bắt đầu bằng $2).,Swing_Windows.log
+T083,Swing,GUI 06_SQL_Server/05_JTable_LichSu,PASS,Đã tải 30 dòng mới nhất.,MenuVerification.log
+T084,Đối chiếu,Đối chiếu đầy đủ 15 bản ghi với byte đầu vào,PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T085,Đối chiếu,Đối chiếu sidecar với certutil,PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T086,Đối chiếu,"Đối chiếu fingerprint DER, certutil và SQL",PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T087,Đối chiếu,PEM và CRT công khai đồng nhất,PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T088,Đối chiếu,"frm_BCrypt XML, component và handler",PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T089,Đối chiếu,"frm_FileHash XML, component và handler",PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T090,Đối chiếu,"frm_KetNoiSQL XML, component và handler",PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T091,Đối chiếu,"frm_LichSu XML, component và handler",PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T092,Đối chiếu,"frm_MD5 XML, component và handler",PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T093,Đối chiếu,"frm_Menu XML, component và handler",PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T094,Đối chiếu,"frm_SHA XML, component và handler",PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T095,Đối chiếu,"frm_SSL XML, component và handler",PASS,Điều kiện kiểm tra đúng,CrossCheck_Windows.log
+T096,Swing,GUI 01_MD5/06_NgoaiTuyen,PASS,128 bit · 32 HEX (Chưa kết nối SQL Server - chưa lưu lịch sử),MenuVerification.log
+T097,Swing,GUI 05_BCrypt/13_ChuaKetNoiSQL,PASS,Lỗi: Chưa cấu hình SQL Server. Hãy mở form Kết nối SQL Server và bấm Test Connection.,MenuVerification.log
+T098,Swing,Đối chiếu từng ô JTable với truy vấn SQL (30 dòng),PASS,Điều kiện kiểm tra đúng,MenuVerification.log
+T099,X.509,Chữ ký và thời hạn của chứng chỉ đọc lại từ đĩa,PASS,Điều kiện kiểm tra đúng,Certificate_Readback.log
+T100,JAR,java -jar khởi động frm_Menu,PASS,Điều kiện kiểm tra đúng,ReleaseCheck.log
+T101,IDE,Mở project và 8 tab Design trong NetBeans,SKIPPED,Chưa tìm thấy NetBeans tại các vị trí cài đặt và menu Start đã kiểm tra.,

@@ -1,0 +1,4 @@
+PASS	GUI 01_MD5/06_NgoaiTuyen	128 bit · 32 HEX (Chưa kết nối SQL Server - chưa lưu lịch sử)
+PASS	GUI 05_BCrypt/13_ChuaKetNoiSQL	Lỗi: Chưa cấu hình SQL Server. Hãy mở form Kết nối SQL Server và bấm Test Connection.
+PASS	GUI 06_SQL_Server/05_JTable_LichSu	Đã tải 30 dòng mới nhất.
+PASS	Đối chiếu từng ô JTable với truy vấn SQL (30 dòng)

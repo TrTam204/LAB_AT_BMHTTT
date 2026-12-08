@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Form version="1.3" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="2" />
+    <Property name="title" type="java.lang.String" value="SHA Hash" />
+  </Properties>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace max="32767" attributes="0" />
+          <Group type="103" groupAlignment="0" attributes="0">
+            <Component id="lbl_student" min="-2" pref="-1" max="32767" attributes="0" />
+            <Group type="102" attributes="0">
+              <Component id="lbl_1" min="-2" pref="-1" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="scroll_plaintext" min="-2" pref="620" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="btn_sha" min="-2" pref="-1" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="lbl_4" min="-2" pref="-1" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="scroll_sha1" min="-2" pref="620" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="lbl_6" min="-2" pref="-1" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="scroll_sha256" min="-2" pref="620" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="lbl_8" min="-2" pref="-1" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="scroll_sha512" min="-2" pref="620" max="32767" attributes="0" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="lbl_status" min="-2" pref="620" max="32767" attributes="0" />
+            </Group>
+          </Group>
+          <EmptySpace max="32767" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace max="32767" attributes="0" />
+          <Component id="lbl_student" min="-2" pref="-1" max="-2" attributes="0" />
+          <EmptySpace min="8" pref="8" max="8" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="lbl_1" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="scroll_plaintext" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="btn_sha" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="lbl_4" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="scroll_sha1" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="lbl_6" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="scroll_sha256" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="lbl_8" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="scroll_sha512" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <Group type="103" attributes="0" groupAlignment="2">
+            <Component id="lbl_status" min="-2" pref="-1" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="6" pref="6" max="6" attributes="0" />
+          <EmptySpace max="32767" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lbl_student">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Nguyễn Hồ Trường Tam  •  MSSV 1150080156" />
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Dialog" size="16" style="1" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_1">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Văn bản đầu vào" />
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scroll_plaintext">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="txt_plaintext">
+          <Properties>
+            <Property name="rows" type="int" value="3" />
+            <Property name="lineWrap" type="boolean" value="true" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JButton" name="btn_sha">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="SHA Hash" />
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btn_shaActionPerformed" />
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lbl_4">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="SHA-1 · 160 bit (40 HEX)" />
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scroll_sha1">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="txt_sha1">
+          <Properties>
+            <Property name="rows" type="int" value="2" />
+            <Property name="lineWrap" type="boolean" value="true" />
+            <Property name="editable" type="boolean" value="false" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lbl_6">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="SHA-256 · 256 bit (64 HEX)" />
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scroll_sha256">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="txt_sha256">
+          <Properties>
+            <Property name="rows" type="int" value="2" />
+            <Property name="lineWrap" type="boolean" value="true" />
+            <Property name="editable" type="boolean" value="false" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lbl_8">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="SHA-512 · 512 bit (128 HEX)" />
+      </Properties>
+    </Component>
+    <Container class="javax.swing.JScrollPane" name="scroll_sha512">
+      <Layout class="org.netbeans.modules.form.compat2.layouts.support.JScrollPaneSupportLayout" />
+      <SubComponents>
+        <Component class="javax.swing.JTextArea" name="txt_sha512">
+          <Properties>
+            <Property name="rows" type="int" value="3" />
+            <Property name="lineWrap" type="boolean" value="true" />
+            <Property name="editable" type="boolean" value="false" />
+          </Properties>
+        </Component>
+      </SubComponents>
+    </Container>
+    <Component class="javax.swing.JLabel" name="lbl_status">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="Sẵn sàng." />
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>

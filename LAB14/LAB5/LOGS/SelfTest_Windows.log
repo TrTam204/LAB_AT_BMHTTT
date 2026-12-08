@@ -1,0 +1,43 @@
+PASS	MD5 abc
+PASS	SHA-1 abc
+PASS	SHA-256 abc
+PASS	SHA-512 abc
+PASS	MD5 abd
+PASS	SHA-1 abd
+PASS	SHA-256 abd
+PASS	SHA-512 abd
+PASS	MD5 Tiếng Việt có dấu
+PASS	SHA-1 Tiếng Việt có dấu
+PASS	SHA-256 Tiếng Việt có dấu
+PASS	SHA-512 Tiếng Việt có dấu
+PASS	MD5 {empty}
+PASS	SHA-1 {empty}
+PASS	SHA-256 {empty}
+PASS	SHA-512 {empty}
+PASS	MD5 {long}
+PASS	SHA-1 {long}
+PASS	SHA-256 {long}
+PASS	SHA-512 {long}
+PASS	MD5 abc khác abd
+PASS	Thiếu sidecar
+PASS	MATCH ban đầu
+PASS	MISMATCH sau sửa
+PASS	MATCH khôi phục
+PASS	Sai định dạng sidecar
+PASS	Chủ thể và tổ chức phát hành
+PASS	RSA 2048
+PASS	SHA256withRSA và chữ ký
+PASS	Thời hạn 365 ngày
+PASS	Đọc PEM và fingerprint
+PASS	CN trống
+PASS	Country sai
+BCrypt A $2a$12$mvmvxXeGQdjLkfd59FFCwu7iMBv.fwK9P0iQkA.KjOk6p57ha.Yd6
+BCrypt B $2a$12$/2uHq/P8NPPHAfKeXMumV.tmZtt1v4av3huPOgDE6lADSOQQtINs.
+Hai lần băm (ms) 759
+PASS	Salt ngẫu nhiên
+PASS	Cost và độ dài
+PASS	Xác thực cả hai hash
+PASS	Sai mật khẩu
+PASS	Mật khẩu ngắn
+PASS	Giới hạn 72 byte
+PASS	BCrypt sai định dạng

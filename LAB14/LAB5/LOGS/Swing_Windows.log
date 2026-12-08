@@ -1,0 +1,33 @@
+PASS	GUI 00_ChuanBi/01_Menu	LAB 5 – Hàm băm, chứng chỉ số và BCrypt
+PASS	GUI 06_SQL_Server/01_SQL_KetNoi_ThanhCong	Kết nối thành công: Microsoft SQL Server 16.00.1000 - database LAB5_HamBam
+PASS	GUI 01_MD5/01_MD5_abc	128 bit · 32 HEX (Đã lưu lịch sử SQL Server)
+PASS	GUI 01_MD5/02_MD5_abd	128 bit · 32 HEX (Đã lưu lịch sử SQL Server)
+PASS	GUI 01_MD5/03_MD5_TiengViet	128 bit · 32 HEX (Đã lưu lịch sử SQL Server)
+PASS	GUI 01_MD5/04_MD5_Rong	128 bit · 32 HEX (Đã lưu lịch sử SQL Server)
+PASS	GUI 01_MD5/05_MD5_VanBanDai	128 bit · 32 HEX (Đã lưu lịch sử SQL Server)
+PASS	GUI 02_SHA/01_SHA_abc	(Đã lưu lịch sử SQL Server)
+PASS	GUI 02_SHA/02_SHA_abd	(Đã lưu lịch sử SQL Server)
+PASS	GUI 02_SHA/03_SHA_TiengViet	(Đã lưu lịch sử SQL Server)
+PASS	GUI 03_FileHash/09_Verify_Thieu_Sidecar	Lỗi: Chưa có tệp hopdong.txt.sha256. Hãy bấm Save Hash trước.
+PASS	GUI 03_FileHash/02_FileHash_SHA256	(Đã lưu lịch sử SQL Server)
+PASS	GUI 03_FileHash/03_Save_Hash	Đã lưu hopdong.txt.sha256
+PASS	GUI 03_FileHash/04_Verify_MATCH	MATCH · Tệp khớp với SHA-256 đã lưu.
+PASS	GUI 03_FileHash/06_Verify_MISMATCH	MISMATCH · Nội dung tệp đã thay đổi.
+PASS	GUI 03_FileHash/07_KhoiPhuc_MATCH	MATCH · Tệp khớp với SHA-256 đã lưu.
+PASS	GUI 03_FileHash/10_Sidecar_Sai	Lỗi: Tệp .sha256 sai định dạng hoặc tên tệp.
+PASS	GUI 04_X509/01_Generate_Certificate	Chữ ký và thời hạn hợp lệ. (Đã lưu thông tin chứng chỉ vào SQL Server)
+PASS	GUI 04_X509/02_Save_Certificate	Đã lưu lab5_certificate.pem.txt
+PASS	GUI 04_X509/07_CN_KhongHopLe	Lỗi: CN (Common Name) không được để trống.
+PASS	GUI 04_X509/08_Country	Lỗi: C (Country) phải là mã 2 chữ cái, ví dụ VN.
+PASS	GUI 05_BCrypt/01_BCrypt_Hash_Lan1	Cost 12 · 60 ký tự · 344 ms
+PASS	GUI 05_BCrypt/02_BCrypt_Hash_Lan2	Cost 12 · 60 ký tự · 283 ms
+PASS	GUI 05_BCrypt/03_Verify_Dung_MatKhau	Đúng mật khẩu.
+PASS	GUI 05_BCrypt/04_Verify_Sai_MatKhau	Sai mật khẩu.
+PASS	GUI 05_BCrypt/05_MatKhau_QuaNgan	Lỗi: Mật khẩu phải có ít nhất 8 ký tự.
+PASS	GUI 05_BCrypt/06_Register_SQL_ThanhCong	Đăng ký thành công.
+PASS	GUI 05_BCrypt/07_Register_Trung_Username	Lỗi: Username đã tồn tại.
+PASS	GUI 05_BCrypt/08_Login_SQL_ThanhCong	Đăng nhập thành công.
+PASS	GUI 05_BCrypt/09_Login_SQL_ThatBai	Sai tên đăng nhập hoặc mật khẩu.
+PASS	GUI 05_BCrypt/11_Unknown	Sai tên đăng nhập hoặc mật khẩu.
+PASS	GUI 05_BCrypt/12_BCrypt_Invalid	Lỗi: Chuỗi BCrypt không hợp lệ (phải bắt đầu bằng $2).
+PASS	GUI 06_SQL_Server/05_JTable_LichSu	Đã tải 30 dòng mới nhất.

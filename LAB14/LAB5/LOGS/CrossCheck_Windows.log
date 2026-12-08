@@ -1,0 +1,12 @@
+PASS	Đối chiếu đầy đủ 15 bản ghi với byte đầu vào
+PASS	Đối chiếu sidecar với certutil
+PASS	Đối chiếu fingerprint DER, certutil và SQL
+PASS	PEM và CRT công khai đồng nhất
+PASS	frm_BCrypt XML, component và handler
+PASS	frm_FileHash XML, component và handler
+PASS	frm_KetNoiSQL XML, component và handler
+PASS	frm_LichSu XML, component và handler
+PASS	frm_MD5 XML, component và handler
+PASS	frm_Menu XML, component và handler
+PASS	frm_SHA XML, component và handler
+PASS	frm_SSL XML, component và handler

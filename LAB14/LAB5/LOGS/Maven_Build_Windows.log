@@ -1,0 +1,53 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< vn.edu.lab:LAB5_HamBam >-----------------------
+[INFO] Building LAB5_HamBam 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ LAB5_HamBam ---
+[INFO] Deleting D:\A.monhoc\LAB_AT_BMHTTT\LAB14\LAB5_HamBam\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ LAB5_HamBam ---
+[INFO] skip non existing resourceDirectory D:\A.monhoc\LAB_AT_BMHTTT\LAB14\LAB5_HamBam\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ LAB5_HamBam ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 19 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ LAB5_HamBam ---
+[INFO] skip non existing resourceDirectory D:\A.monhoc\LAB_AT_BMHTTT\LAB14\LAB5_HamBam\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ LAB5_HamBam ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ LAB5_HamBam ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junit.JUnit3Provider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running week_05.SelfTest
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s -- in week_05.SelfTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 0, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.1:jar (default-jar) @ LAB5_HamBam ---
+[INFO] Building jar: D:\A.monhoc\LAB_AT_BMHTTT\LAB14\LAB5_HamBam\target\LAB5_HamBam-1.0-SNAPSHOT.jar
+[INFO] 
+[INFO] --- dependency:3.7.1:copy-dependencies (runtime) @ LAB5_HamBam ---
+[INFO] Copying artifact 'com.microsoft.sqlserver:mssql-jdbc:jar:12.8.1.jre11:compile' (C:\Users\TRUONG TAM\.m2\repository\com\microsoft\sqlserver\mssql-jdbc\12.8.1.jre11\mssql-jdbc-12.8.1.jre11.jar) to D:\A.monhoc\LAB_AT_BMHTTT\LAB14\LAB5_HamBam\target\lib\mssql-jdbc-12.8.1.jre11.jar
+[INFO] Copying artifact 'org.bouncycastle:bcprov-jdk18on:jar:1.78.1:compile' (C:\Users\TRUONG TAM\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.78.1\bcprov-jdk18on-1.78.1.jar) to D:\A.monhoc\LAB_AT_BMHTTT\LAB14\LAB5_HamBam\target\lib\bcprov-jdk18on-1.78.1.jar
+[INFO] Copying artifact 'org.bouncycastle:bcpkix-jdk18on:jar:1.78.1:compile' (C:\Users\TRUONG TAM\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.78.1\bcpkix-jdk18on-1.78.1.jar) to D:\A.monhoc\LAB_AT_BMHTTT\LAB14\LAB5_HamBam\target\lib\bcpkix-jdk18on-1.78.1.jar
+[INFO] Copying artifact 'org.bouncycastle:bcutil-jdk18on:jar:1.78.1:compile' (C:\Users\TRUONG TAM\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.78.1\bcutil-jdk18on-1.78.1.jar) to D:\A.monhoc\LAB_AT_BMHTTT\LAB14\LAB5_HamBam\target\lib\bcutil-jdk18on-1.78.1.jar
+[INFO] Copying artifact 'org.mindrot:jbcrypt:jar:0.4:compile' (C:\Users\TRUONG TAM\.m2\repository\org\mindrot\jbcrypt\0.4\jbcrypt-0.4.jar) to D:\A.monhoc\LAB_AT_BMHTTT\LAB14\LAB5_HamBam\target\lib\jbcrypt-0.4.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  36.894 s
+[INFO] Finished at: 2026-12-08T13:33:50+07:00
+[INFO] ------------------------------------------------------------------------

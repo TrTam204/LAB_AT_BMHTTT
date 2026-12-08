@@ -1,0 +1,8 @@
+lab5_certificate.crt
+Subject   : C=VN,ST=Ho Chi Minh,L=Ho Chi Minh,OU=Khoa CNTT,O=Truong Dai hoc,CN=lab5.local
+Issuer    : C=VN,ST=Ho Chi Minh,L=Ho Chi Minh,OU=Khoa CNTT,O=Truong Dai hoc,CN=lab5.local
+Serial    : F287626963868F48
+Valid     : Tue Dec 08 13:34:27 ICT 2026  ->  Wed Dec 08 13:34:27 ICT 2027
+Algorithm : SHA256withRSA, khóa RSA 2048 bit
+SHA-256 fingerprint: 55bc0660a7d4392e38793e7f80dde16b58c8d7a27c51381c3db5610df2226250
+PASS	Chữ ký và thời hạn của chứng chỉ đọc lại từ đĩa
