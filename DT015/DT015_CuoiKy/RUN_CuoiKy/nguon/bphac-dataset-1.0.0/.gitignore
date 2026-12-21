@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+
+# Session/tooling artifacts, not part of the release
+.claude/
+
+# Pre-project leftovers (superseded by scripts/, never used by the actual pipeline)
+agents (1).json
+anomaly_metadata copy.json
+plant/
+
+# Original design doc -- DESIGN_SPEC.md is the tracked copy, no need for both
+guide line for creating dataset.txt
+
+# The other Claude session's reference implementation -- kept locally only,
+# has a confirmed correctness bug (S5 authorization), not part of this release
+files (1)/
+
+# Intermediate pipeline artifacts -- regeneratable via scripts/run_all.py,
+# only access_logs_final.csv is "the dataset"
+data/access_logs.csv
+data/access_logs_with_anomalies.csv
+
+# This-conversation debugging artifacts, not generator output
+data/validation_report_ours.json
+data/sample_rows_and_counts.txt
+data/validation_output.txt

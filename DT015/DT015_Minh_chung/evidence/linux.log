@@ -1,0 +1,9 @@
+Linux 6.18.64 2026-12-13T06:45:24.359249+00:00
+Initial mode 0o644
+ACL read: Operation not supported
+Before 0o644 read True
+ACL read: Operation not supported
+Owner read only 0o400 read True
+ACL read: Operation not supported
+Restore 0o644 read True
+PASS: mode bits and readback only. No M1 or Windows test.

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset or generator, please cite it as below."
+type: dataset
+title: "BPHAC: A Synthetic Access-Log Dataset for Behaviour-Policy Hybrid Access Control in Human-Robot Collaborative Manufacturing"
+authors:
+  - family-names: "Farhadi"
+    given-names: "Tara"
+    affiliation: "[YOUR INSTITUTION -- fill in before publishing]"
+    orcid: "[YOUR ORCID, optional -- e.g. https://orcid.org/0000-0000-0000-0000]"
+version: 1.0.0
+date-released: "2026-07-29"
+repository-code: "[GITHUB URL -- fill in after creating the repo]"
+doi: "[ZENODO DOI -- fill in after the first GitHub release archives to Zenodo]"
+license: "MIT"
+keywords:
+  - access control
+  - human-robot collaboration
+  - manufacturing
+  - anomaly detection
+  - synthetic dataset
+  - insider threat
+  - industrial control systems

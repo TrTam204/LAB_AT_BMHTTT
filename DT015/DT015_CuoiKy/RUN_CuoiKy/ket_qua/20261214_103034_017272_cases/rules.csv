@@ -1,0 +1,25 @@
+id,os,task,observed,verified,allowed,exception,label,reason,M0,M0_E,M0_V,M1,M2,M2_needs_verified
+01,Linux,ACL,1,1,0,0,1,quyền vượt chính sách,1,1,1,1,1,1
+02,Linux,ACL,1,0,0,0,0,mask giới hạn quyền nhóm,1,1,0,0,0,1
+03,Linux,ACL,1,1,1,0,0,đúng vai trò,0,0,0,0,0,0
+04,Linux,ACL,1,1,0,1,0,ngoại lệ được duyệt,1,0,1,0,0,0
+05,Windows,ACL,1,1,0,0,1,quyền trực tiếp,1,1,1,1,1,1
+06,Windows,ACL,0,1,0,0,1,qua nhóm,0,0,1,1,1,1
+07,Windows,ACL,1,0,0,0,0,quyền bị giới hạn,1,1,0,0,0,1
+08,Windows,ACL,1,?,0,0,?,thiếu ngữ cảnh nhóm,1,1,?,?,?,1
+09,Linux,inherit,1,1,0,0,1,quyền con trái chính sách,1,1,1,1,1,1
+10,Linux,inherit,1,0,0,0,0,chỉ có mặc định ở cha,1,1,0,0,0,1
+11,Linux,inherit,1,1,1,0,0,được phép kế thừa,0,0,0,0,0,0
+12,Linux,inherit,0,1,0,0,1,nguồn đã xác minh riêng,0,0,1,1,1,1
+13,Windows,inherit,1,1,0,0,1,sai phạm vi,1,1,1,1,1,1
+14,Windows,inherit,1,1,1,0,0,đúng phạm vi,0,0,0,0,0,0
+15,Windows,inherit,1,1,0,1,0,ngoại lệ hợp lệ,1,0,1,0,0,0
+16,Windows,inherit,1,?,0,0,?,thiếu chính sách cha,1,1,?,?,?,1
+17,Linux,idle,90,100,0,0,1,đủ bằng chứng,1,1,1,1,1,1
+18,Linux,idle,120,120,0,1,0,dịch vụ được duyệt,1,0,1,0,0,0
+19,Linux,idle,100,?,0,0,?,log không đủ dài,1,1,?,?,?,1
+20,Linux,idle,10,10,0,0,0,vẫn hoạt động,0,0,0,0,0,1
+21,Windows,idle,110,100,0,0,1,vượt hạn,1,1,1,1,1,1
+22,Windows,idle,90,90,0,0,1,đúng ngưỡng,1,1,1,1,1,1
+23,Windows,idle,95,5,0,0,0,có hoạt động nguồn khác,1,1,0,0,0,1
+24,Windows,idle,89,89,0,0,0,dưới ngưỡng,0,0,0,0,0,1

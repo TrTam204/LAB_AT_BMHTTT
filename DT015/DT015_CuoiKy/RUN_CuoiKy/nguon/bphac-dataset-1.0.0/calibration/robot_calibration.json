@@ -1,0 +1,142 @@
+{
+  "source": "literature_typical",
+  "fallback_reason": "PyBullet has no prebuilt Windows wheel for any CPython version (confirmed via PyPI file index; last Windows wheel published was for cp35/cp27 in 2019). Building from source requires installing MSVC C++ Build Tools, which was not authorized for this run. Falling back per the guideline's explicit Step 1 fallback clause.",
+  "seed": 20260727,
+  "robot_types": {
+    "assembly_robot": {
+      "distribution": "gamma",
+      "params": {
+        "shape": 47.265625,
+        "loc": 11.25,
+        "scale": 0.2909090909090909
+      },
+      "mean_seconds": 25.0,
+      "std_seconds": 2.0,
+      "cv_target": 0.08,
+      "min_observed_in_check_sample": 18.310186957148286,
+      "phases": [
+        [
+          "approach",
+          0.15
+        ],
+        [
+          "grasp",
+          0.15
+        ],
+        [
+          "transport",
+          0.25
+        ],
+        [
+          "place",
+          0.15
+        ],
+        [
+          "retract",
+          0.15
+        ],
+        [
+          "log_io",
+          0.15
+        ]
+      ],
+      "basis": "Single high-speed pick motions (delta/SCARA/6-axis) run 0.3-0.8s, but this project's task_program models a COMPLETE multi-step operation (approach, grasp, transport, place, retract, sensor/log I/O), not a bare motion primitive. 25s sits in the commonly cited 15-45s range for multi-step robotic assembly-station cycles used in cycle-time balancing of assembly cells.",
+      "citations": [
+        "Standard Bots, 'High-speed pick and place robots' (2025) - single-motion cycle-time figures",
+        "PatentPC, 'Robotic Arm Trends: Size, Speed, and Application Data' (2025)",
+        "FIRGELLI, 'Robot Cycle Time & Throughput Estimator' - cycle-time balancing methodology"
+      ]
+    },
+    "transport_robot": {
+      "distribution": "gamma",
+      "params": {
+        "shape": 6.250000000000002,
+        "loc": 21.7635,
+        "scale": 2.8490399999999996
+      },
+      "mean_seconds": 39.57000000000001,
+      "std_seconds": 7.1226,
+      "cv_target": 0.18,
+      "min_observed_in_check_sample": 23.737334879729634,
+      "phases": [
+        [
+          "accelerate",
+          0.15
+        ],
+        [
+          "cruise",
+          0.55
+        ],
+        [
+          "decelerate_arrive",
+          0.3
+        ]
+      ],
+      "basis": "39.57s point-to-point cycle time taken directly from a measured AGV container-transport case study. Higher CV (0.18) than the other robot types reflects the 'system traffic factor' / congestion variability specifically called out in AGV cycle-time literature.",
+      "citations": [
+        "Advances in Science, Technology and Engineering Systems Journal (ASTESJ) v05/i02, 'Implementing an AGV System to Transport Finished Goods to the Warehouse' - measured cycle time 39.57s"
+      ]
+    },
+    "inspection_robot": {
+      "distribution": "gamma",
+      "params": {
+        "shape": 25.0,
+        "loc": 8.0,
+        "scale": 0.48
+      },
+      "mean_seconds": 20.0,
+      "std_seconds": 2.4,
+      "cv_target": 0.12,
+      "min_observed_in_check_sample": 13.639276699670747,
+      "phases": [
+        [
+          "move_to_viewpoint",
+          0.4
+        ],
+        [
+          "dwell_inspect",
+          0.3
+        ],
+        [
+          "move_back",
+          0.3
+        ]
+      ],
+      "basis": "Mobile inspection cycle = reposition-to-viewpoint + dwell for measurement/imaging + return. Reported inspection-station cycle times span roughly 2-50s depending on part complexity and load/unload overhead; 20s is a representative mid-range figure for a repositioning (non-fixed) inspection unit rather than a stationary line-scan camera.",
+      "citations": [
+        "Standard Bots, 'Robotic inspection in 2026: Leaner quality control'",
+        "arXiv:2312.09232, 'DVQI: Multi-task Hardware-integrated AI System for Automated Visual Inspection in Electronics Manufacturing' (~50s incl. load/unload)"
+      ]
+    },
+    "camera_robot": {
+      "distribution": "gamma",
+      "params": {
+        "shape": 36.0,
+        "loc": 4.0,
+        "scale": 0.16666666666666666
+      },
+      "mean_seconds": 10.0,
+      "std_seconds": 1.0,
+      "cv_target": 0.1,
+      "min_observed_in_check_sample": 6.857220192907588,
+      "phases": [
+        [
+          "move_to_viewpoint",
+          0.45
+        ],
+        [
+          "dwell_capture",
+          0.1
+        ],
+        [
+          "move_back",
+          0.45
+        ]
+      ],
+      "basis": "Same move/dwell/move-back structure as inspection_robot per the guideline's explicit definition ('same as inspection but shorter dwell'), so mean is set to roughly half of inspection_robot's, with dwell fraction cut from 30% to 10% of the cycle.",
+      "citations": [
+        "Derived from inspection_robot figure per guideline definition (relative, not independent, literature figure)."
+      ]
+    }
+  }
+}

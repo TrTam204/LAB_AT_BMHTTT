@@ -1,0 +1,54 @@
+{
+  "ran_at_utc": "2026-12-13T15:40:17.944695+00:00",
+  "evidence_dir": "D:\\A.monhoc\\LAB_AT_BMHTTT\\DT015\\DT015_Minh_chung\\evidence",
+  "passed": 9,
+  "total": 9,
+  "all_passed": true,
+  "results": [
+    {
+      "name": "SHA-256 toàn bộ thư mục evidence",
+      "passed": true,
+      "detail": "30/30 tệp khớp SHA-256"
+    },
+    {
+      "name": "Quyền (M0/M1) & loại trừ UNKNOWN",
+      "passed": true,
+      "detail": "24 ca, UNKNOWN=['08', '16', '19'], mẫu số đã rõ=21, M0 sai 9 ca, M1 đúng 21/21 (trong tập tự thiết kế)"
+    },
+    {
+      "name": "Linux log nguyên văn & ACL chưa xác minh",
+      "passed": true,
+      "detail": "linux.log nguyên văn (9 dòng), ACL='Chưa xác minh', Windows='Chưa đo'"
+    },
+    {
+      "name": "BPHAC chính (20%), 128 đổi dấu & bootstrap 7 ngày",
+      "passed": true,
+      "detail": "K=4604, B1=173 (h=59,r=114), B3=172 (h=55,r=117), 128 đổi dấu p=1.0, bootstrap N=823543 CI=[-9.0, 6.0] ca/7 ngày"
+    },
+    {
+      "name": "BPHAC phân tích bổ sung (15%) ẩn kiểm định chính",
+      "passed": true,
+      "detail": "Ngân sách 15% ghi rõ 'Phân tích bổ sung (15% — ngoài ngân sách khóa 20%)', đã ẩn kiểm định chính"
+    },
+    {
+      "name": "Amazon điểm lưu (20%)",
+      "passed": true,
+      "detail": "N=6552, K=1311, B1 (logistic)=170, B3 (kết hợp phòng ban)=177"
+    },
+    {
+      "name": "Bản sao thiếu tệp amazon_scores.csv",
+      "passed": true,
+      "detail": "Bản sao thiếu amazon_scores.csv → SHA256 báo MISSING_FILE, màn hình Amazon bị khóa, màn hình Quyền vẫn mở"
+    },
+    {
+      "name": "Bản sao sửa băm linux.log",
+      "passed": true,
+      "detail": "Bản sao sửa 1 dòng linux.log → màn hình Linux bị khóa và báo MISMATCH"
+    },
+    {
+      "name": "Bản sao thiếu SHA256SUMS",
+      "passed": true,
+      "detail": "Bản sao thiếu SHA256SUMS → khóa toàn bộ 4 màn hình dữ liệu"
+    }
+  ]
+}

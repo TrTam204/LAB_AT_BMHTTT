@@ -1,0 +1,14 @@
+RUN ket_qua\20261214_104127_195963_bphac 2026-12-14T10:41:27.196677+07:00
+Windows 3.13.2 pandas 2.2.3 sklearn 1.8.0
+Analysis SHA256 984ef14f953b357e11abba9752b101701ec909d647acd4ece792ddc5369b4188
+Zenodo 21701530 nguon\bphac-dataset-1.0.0.zip MD5 f97ffe4141c908e6c8637f3ccd15e76c SHA256 9bb9079ab937216a9af5e451559aef9cb20390d5844de082a6278fb0f1141112
+ZIP member bphac-dataset-1.0.0/data/access_logs_final.csv
+CSV SHA256 ef32ec760a8bd4839d3c7523fd67dec4bea59759f1172e6ddffa07c425ad245d
+dups 0 roles 8
+          log_id  user_id  session_id  is_anomaly
+day                                              
+(0, 14]    45291       67        2263           0
+(14, 21]   23092       67        1257         297
+(21, 28]   23005       67        1294         252
+Source rows 91388 Unique subjects 67 Features ['user_id', 'role', 'action', 'resource', 'shift_id']
+1/3 Source checked. Train from days 1-14 | Enter RUN to continue: 
