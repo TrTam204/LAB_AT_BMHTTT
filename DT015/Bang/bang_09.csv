@@ -1,0 +1,6 @@
+﻿Biến thể,Căn cứ,Xét ngoại lệ,Thứ tự quyết định
+M0,observed,Không,So dấu hiệu với chính sách.
+M0_E,observed,Có,Bổ sung ngoại lệ cho M0.
+M0_V,verified,Không,Dùng bằng chứng đã xác minh.
+M1,verified,Có,Kiểm tra dữ liệu xác minh trước khi kết luận.
+M2,verified nếu cần,Có,Dừng sớm khi chính sách hoặc ngoại lệ cho phép.

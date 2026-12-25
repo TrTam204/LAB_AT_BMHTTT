@@ -1,0 +1,6 @@
+﻿Thành phần,Thao tác,Đầu ra
+liu,Đọc thống kê A1 và lọc theo ngưỡng.,A1.csv
+rule trong cases,"Xét dấu hiệu, phê duyệt và xác minh.",rules.csv
+"fit, score, more","Lập bảng đếm, học IF và tính điểm.",Điểm trong bộ nhớ
+"fuse, ev","Phối hợp thứ hạng, chọn danh sách và tính AP.","weights.csv, test.csv, summary.csv"
+finish,Ghi mã băm từng tệp kết quả.,SHA256SUMS.txt

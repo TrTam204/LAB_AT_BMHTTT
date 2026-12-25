@@ -1,0 +1,4 @@
+*.csv -text
+*.py -text
+*.log -text
+*.json -text

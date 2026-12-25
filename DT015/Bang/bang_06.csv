@@ -1,0 +1,7 @@
+﻿Nguồn,Đơn vị quan sát,Phiên bản và mục đích
+"Liu và cộng sự [1], 2025",36 quy trình cùng thống kê chuyên gia và mô tả nhiệm vụ.,Phụ lục cố định đi kèm bài báo. Dùng để khảo sát độ nhạy.
+"DT015, 2026",24 ca Linux và Windows có nhãn tham chiếu.,Tệp cases.csv do sinh viên lập. Giữ nguyên giữa các lần đối chiếu.
+"BPHAC v1, 2026",Nhật ký mô phỏng người và robot trong sản xuất.,Bản Zenodo ngày 30/07/2026. Chưa có lịch cập nhật định kỳ được xác nhận.
+"SynthITD, 2026","35.850 sự kiện tệp trong 28 ngày đầu, 60 người.","Bản tech, 08/10/2026. Giữ cố định hai tệp CSV để đối chiếu."
+"Thực hành giữa kỳ, 2026","37 dòng Windows, 18 dòng Linux mỗi kịch bản.",Bản lưu. FullControl tăng từ 2/3 lên 3/3. Không dùng xếp hạng.
+"Audit of Logical Security Controls, 2025",Tài liệu phục vụ thực hành kiểm toán kiểm soát logic.,"Bản v1, 29/09/2025. Hồ sơ và mã mẫu FinGroup thiếu chuỗi thao tác có nhãn theo thời điểm."

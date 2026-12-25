@@ -1,0 +1,5 @@
+﻿Câu hỏi,Giả thuyết,Phép đối chiếu
+RQ1. Ngưỡng đồng thuận ảnh hưởng ra sao?,H1. OP.5 nhạy với giới hạn IQR hơn OP.4.,"Giữ nguyên trung vị tối thiểu, thay giới hạn IQR."
+RQ2. Có thể giảm xác minh không?,H2. M2 cần ít lượt xác minh hơn M1 và giữ quyết định.,"Ghép theo id, kể cả ba ca chưa rõ."
+RQ3. Ngữ cảnh có giúp ưu tiên sự kiện?,H3. B4 tìm được nhiều bất thường hơn B1 ở mức 20%.,"So số phát hiện ở cùng ngân sách, đối chiếu thêm B3 và IF."
+RQ3. Mức tăng có ổn định?,H4. Chênh lệch theo ngày có ý nghĩa thống kê.,Kiểm định hai phía ở mức 5%. Khả năng khái quát cần dữ liệu độc lập.

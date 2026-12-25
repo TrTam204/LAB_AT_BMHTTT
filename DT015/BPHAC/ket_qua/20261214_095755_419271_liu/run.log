@@ -1,0 +1,13 @@
+RUN ket_qua\20261214_095755_419271_liu 2026-12-14T09:57:55.419973+07:00
+Windows 3.13.2 pandas 2.2.3 sklearn 1.8.0
+Analysis SHA256 984ef14f953b357e11abba9752b101701ec909d647acd4ece792ddc5369b4188
+Source nguon\tyaf020_supplemental_files.zip 8337ba7d87a1d5a97b5cfb92a5052d4b69267645b59c47f1a334f364ee51d1a3
+Appendix SHA256 6209624df46388711f7ae06163afa7048f8f4e762320fa7dd4519dbd282d9fd8
+process_id                    name mean  median mode   sd  iqr
+      OP.4 Identity Administration  4.8     5.0    5 0.42  0.0
+      OP.5   Access Administration  4.5     4.5    5 0.53  1.0
+Median >= 4 IQR <= 1 kept 36 OP.5 kept True
+Median >= 4.5 IQR <= 1 kept 21 OP.5 kept True
+Median >= 4 IQR <= 0.75 kept 22 OP.5 kept False
+Median >= 4.5 IQR <= 0.75 kept 13 OP.5 kept False
+DONE ket_qua\20261214_095755_419271_liu

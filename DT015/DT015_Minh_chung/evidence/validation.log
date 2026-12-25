@@ -1,7 +1,0 @@
-Days [ 0  2  0 -3  0  0  0] Bootstrap N 823543 CI TP [-9.  6.]
-Amazon B1 170
-Amazon B3 177
-B1 4604 {'human': 59, 'robot': 114}
-B3 4604 {'human': 55, 'robot': 117}
-Unknown ['08', '16', '19']
-M0 errors ['02', '04', '06', '07', '10', '12', '15', '18', '23']

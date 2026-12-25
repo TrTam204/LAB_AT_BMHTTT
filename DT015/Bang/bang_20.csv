@@ -1,0 +1,7 @@
+﻿Tiêu chí,Kết quả,Kết luận trong phạm vi dữ liệu
+S1 • H1,"OP.4 đạt 4/4, OP.5 đạt 2/4.",OP.5 nhạy hơn với ngưỡng IQR.
+S2 • H2,24 lượt giảm còn 18.,Giảm 25% số lượt cần xác minh.
+S3 • H2,0/24 quyết định thay đổi.,Giữ cả ba trường hợp chưa rõ.
+S4 • H3,B4 hơn B1 29 trường hợp.,Đạt về số phát hiện ở mức duyệt 20%.
+S5 • RQ3,"AP giảm từ 0,3194 còn 0,1829.",B4 không duy trì AP của B1.
+S6 • H4,"p = 0,0625.",Chưa có ý nghĩa thống kê ở mức 5%.

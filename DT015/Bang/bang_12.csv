@@ -1,0 +1,7 @@
+﻿Nhóm,Tình huống,Hiện trạng,Đề xuất
+Giả mạo,Tự nhận là người duyệt.,Đọc cờ có sẵn.,Xác thực người duyệt.
+Sửa đổi,Thay nhật ký hoặc luật.,Có SHA-256 cho tệp.,Bảo vệ bản băm tham chiếu.
+Chối bỏ,Không truy được người sửa.,"Có run.log, thiếu danh tính.",Lưu người sửa và phiên bản.
+Lộ dữ liệu,Lộ lịch làm việc.,Dùng mô phỏng.,"Ẩn danh, giới hạn đọc."
+Từ chối dịch vụ,Tệp lớn làm cạn bộ nhớ.,Nạp toàn tệp.,Chặn tệp vượt hạn mức.
+Nâng quyền,Dùng ngoại lệ quá hạn.,Chưa kiểm tra hạn.,Xét thời gian và phạm vi.

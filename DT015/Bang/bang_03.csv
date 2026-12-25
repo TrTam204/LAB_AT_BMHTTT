@@ -1,0 +1,11 @@
+﻿Nguồn,Dữ liệu và nhiệm vụ,Mô hình,Kết quả công bố
+[1] Liu,Phiếu Delphi về quản trị,CSMPA,"36 quy trình đạt ngưỡng, 10 phản hồi vòng cuối."
+[2] Bittard,Quyền tích lũy mô phỏng,Khai phá vai trò,"Độ chính xác phát hiện trung bình 90%, sửa trên 95%."
+"[3] Blundo, Cimato",Bộ chuẩn gán quyền có ràng buộc,"Túi từ, tìm vai trò",So chất lượng các tập vai trò. Chưa xác minh được trị số từ toàn văn.
+[4] Abdulraheem,Quyền Kubernetes,Tối ưu RBAC bằng GWO,"Ở các lần khả thi, Precision trung bình 0,756, tỷ lệ quyền dư 0,244."
+[5] Alkhorem,Ca thay đổi chính sách,Đồ thị HPol,So thời gian và không gian ở Bảng 13 của [5]. Không dùng Accuracy.
+[6] Díaz-Rodríguez,Khai phá luật từ nhật ký AMZ′,Mạng phức hợp ABAC,"156 luật, độ phức tạp có trọng số WSC = 564."
+[7] Chen,"BGL, HDFS, Hadoop, Spirit, Thunderbird",Hybrid-P,ROC-AUC tăng trung bình 21% so với đối chứng cổ điển tốt nhất từng bộ.
+[8] Berlato,Chuỗi yêu cầu theo quy trình BPMN,"OPA, XACML, CryptoAC",Đối chiếu hiệu năng 3 cơ chế thực thi. Không xếp theo Accuracy.
+"[9] Bui, Panda",Quyết định truy cập có thuộc tính mới,Biểu diễn vectơ,Accuracy trên 93% khi mọi token đều đã biết.
+[10] Nasirzadeh,Bất thường nhật ký ZooKeeper,CoLog,"Recall 99,94% trong phép thử trên ZooKeeper."

@@ -1,0 +1,7 @@
+﻿Trường nguồn,Cách xử lý,Kết quả sử dụng
+"timestamp, session_id",Đổi thời gian thành ngày và kiểm tra biên phiên.,Chia tập theo ngày.
+"user_id, agent_type","Giữ mã chủ thể, tách người và robot.",Lịch sử cá nhân và phân tầng kết quả.
+"human_role, robot_type",Chọn theo loại chủ thể.,Một cột role có 8 giá trị.
+"action, resource",Ghép thành cặp có thứ tự.,Đối tượng đếm tần suất.
+previous_action,Dùng trường có sẵn theo chủ thể.,Điều kiện bổ sung của B4.
+is_anomaly,Tách khỏi đặc trưng dự đoán.,Đối chiếu sau khi xếp hạng.

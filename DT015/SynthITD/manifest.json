@@ -1,0 +1,99 @@
+{
+  "config": {
+    "seed": 7,
+    "name": "synthitd_tech",
+    "domain": "tech",
+    "n_employees": 60,
+    "insider_prevalence": 0.1,
+    "anomalous_benign_rate": 0.08,
+    "start_date": "2024-01-01",
+    "horizon_days": 60,
+    "workday_start_hour": 8.0,
+    "workday_end_hour": 18.0,
+    "lunch_hours": [
+      12.0,
+      13.0
+    ],
+    "activity_scale": 1.0,
+    "behavior_dropout": 0.05,
+    "max_active_episodes": null,
+    "enabled_playbooks": [],
+    "legacy_cert_mode": false,
+    "channel_coverage": {},
+    "sensor_dropout": 0.0,
+    "renderer": "template",
+    "render_fraction": 1.0,
+    "model": "claude-opus-4-8",
+    "render_max_events": null
+  },
+  "summary": {
+    "name": "synthitd_tech",
+    "domain": "tech",
+    "n_employees": 60,
+    "horizon_days": 60,
+    "n_events_full": 351517,
+    "n_events_observed": 351517,
+    "activated_insiders": 3,
+    "insider_population": 6,
+    "anomalous_benign_population": 5,
+    "label_counts_full": {
+      "benign": 349919,
+      "anomalous_benign": 1482,
+      "precursor": 63,
+      "malicious": 53
+    },
+    "label_counts_observed": {
+      "benign": 349919,
+      "anomalous_benign": 1482,
+      "precursor": 63,
+      "malicious": 53
+    },
+    "observability": {
+      "total_events": 351517,
+      "observed_events": 351517,
+      "dropped_events": 0,
+      "dropped_malicious_events": 0,
+      "effective_recall_ceiling": 1.0,
+      "per_channel_coverage": {
+        "logon": 1.0,
+        "idp": 1.0,
+        "device": 1.0,
+        "file": 1.0,
+        "email": 1.0,
+        "http": 1.0,
+        "chat": 1.0,
+        "ticket": 1.0,
+        "vcs": 1.0,
+        "dlp": 1.0,
+        "endpoint": 1.0,
+        "hr": 1.0
+      }
+    }
+  },
+  "n_episodes": 3,
+  "technique_ids_in_data": [
+    "T1005",
+    "T1052",
+    "T1074",
+    "T1078",
+    "T1083",
+    "T1087",
+    "T1485",
+    "T1489",
+    "T1565",
+    "T1567"
+  ],
+  "render": {
+    "backend": "template",
+    "plans": 72253,
+    "rendered": 72253,
+    "lint": {
+      "scanned_fields": 113147,
+      "flagged_fields": 0,
+      "redactions": 0,
+      "leak_rate": 0.0,
+      "term_hits": {}
+    },
+    "backend_stats": {}
+  }
+}
